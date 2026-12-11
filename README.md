@@ -3,8 +3,8 @@
 ## Overview
 
 This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected the populations  
-of grey seals in the prehistoric Baltic Sea.
-This project forms part of the activities associated with the Master’s programme *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
+of harp seals in the prehistoric Baltic Sea.
+This project forms part of the activities associated with the MA course *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
 it forms part of a broader doctoral research project, within the framework of the author’s doctoral studies at Stockholm University.
 
 ## Research problem
@@ -13,10 +13,8 @@ However, there is still scope to explore in greater depth how these practices we
 In this regard, further research is still needed to determine which patterns and relationships were necessary for the hunting of marine and terrestrial mammals. Furthermore, we must continue to pay attention to the social relationships implicit in hunting practices.
 
 ## Model purpose
-
-Specifically, this project aims to model environmental conditions and human exploitation in order to investigate how harp seal  
-(*Pagophilus groenlandicus*) populations responded to different environmental conditions and human pressure.  
-The aim is to develop, understand, apply and evaluate a basic model of seal population dynamics under different reproductive conditions  
+  
+The aim is to develop, understand, apply and evaluate a basic model of harp seal (*Pagophilus groenlandicus*) population dynamics under different reproductive conditions  
 and hunting pressures.
 
 ## Current scope
@@ -24,15 +22,16 @@ and hunting pressures.
 The scope of this model has been defined to address interactions which, whilst simple, are relevant to future implementations.
 With this in mind, a deliberate decision was taken to consider only one species of mammal; to generalise the environmental conditions in aspects essential  
 to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst treating humans as a global parameter (hunting pressure).  
-Similarly, the current model does not correspond to the study area in either time or space; this will be taken into account in future implementations.
+Similarly, the current model does not correspond to the study area in either time or space; this will be taken into account in future implementations.  
+For now, I consider an abstract temporal and spatial representation.
 ### In sum, this model includes:
-- One Agent: the harp seal (*Pagophilus groenlandicus*)
+- One agent type: the harp seal (*Pagophilus groenlandicus*)
 - Population dynamics
 - Ice conditions during the breeding season
 - Reproduction and survival of pups
 - Mortality due to hunting by humans
 - Natural mortality
-- Growth, decline and eventual extinction of the population
+- Population persistence, growth, decline and potential extirpation of the population
 
 ## Conceptual model
 
@@ -51,7 +50,6 @@ Similarly, the current model does not correspond to the study area in either tim
 
 ## License
 
-This template uses the MIT License.
 
 ## Citation  
 If you use or adapt this model, please cite:
