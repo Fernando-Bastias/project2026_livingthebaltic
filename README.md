@@ -14,15 +14,18 @@ In this regard, further research is still needed to determine which patterns and
 
 ## Model purpose
 
-Specifically, this project aims to model past environmental conditions and human exploitation in order to investigate how harp seal  
-(*Pagophilus groenlandicus*) populations responded to different environmental conditions and human pressure.
+Specifically, this project aims to model environmental conditions and human exploitation in order to investigate how harp seal  
+(*Pagophilus groenlandicus*) populations responded to different environmental conditions and human pressure.  
+The aim is to develop, understand, apply and evaluate a basic model of seal population dynamics under different reproductive conditions  
+and hunting pressures.
 
 ## Current scope
 
 The scope of this model has been defined to address interactions which, whilst simple, are relevant to future implementations.
 With this in mind, a deliberate decision was taken to consider only one species of mammal; to generalise the environmental conditions in aspects essential  
-to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst treating humans as a global parameter (hunting pressure).
-In sum, this model includes:
+to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst treating humans as a global parameter (hunting pressure).  
+Similarly, the current model does not correspond to the study area in either time or space; this will be taken into account in future implementations.
+### In sum, this model includes:
 - One Agent: the harp seal (*Pagophilus groenlandicus*)
 - Population dynamics
 - Ice conditions during the breeding season
@@ -40,6 +43,7 @@ In sum, this model includes:
 ## State machine
 
 ## Future development
+
 
 ## References
 
