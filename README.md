@@ -35,6 +35,9 @@ For now, I consider an abstract temporal and spatial representation.
 
 ## Conceptual model
 
+<img width="1244" height="712" alt="{47CAC839-B56C-48E0-BB84-F461008805E5}" src="https://github.com/user-attachments/assets/e2c11ae2-c764-47b9-9885-7c7cf398466f" />
+
+
 ## Entities, parameters and variables
 
 ## Process flowchart
