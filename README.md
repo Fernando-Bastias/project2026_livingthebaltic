@@ -1,91 +1,62 @@
-# Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin
-
+# Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin  
 [![DOI](https://zenodo.org/badge/1448132380.svg)](https://doi.org/10.5281/zenodo.24008075)
-
 ## Overview
 
-This project develops an exploratory agent-based model (ABM) that investigates human communities, marine mammals, and environmental change in the prehistoric Baltic Sea Basin.  
-I created it as part of the MA course *Agent-based Modelling for Archaeologists* taught at the University of Cologne, within my doctoral studies at Stockholm University.
-Due this is an ongoing project, most of the following is under development and it will be updated together with the model.
+This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected the populations  
+of grey seals in the prehistoric Baltic Sea.
+This project forms part of the activities associated with the Master’s programme *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
+it forms part of a broader doctoral research project, within the framework of the author’s doctoral studies at Stockholm University.
 
-## Concept and objectives
+## Research problem
+Academic literature on the Baltic Sea region has highlighted the clear dependence of hunter-gatherer groups on the sea and its resources, as well as their relationship with it. Similarly, the practice of terrestrial hunting, together with the mechanisms and technology that made it possible, has also been the subject of considerable attention.  
+However, there is still scope to explore in greater depth how these practices were organised socially.  
+In this regard, further research is still needed to determine which patterns and relationships were necessary for the hunting of marine and terrestrial mammals. Furthermore, we must continue to pay attention to the social relationships implicit in hunting practices.
 
-The overall project focuses on human-animal-environment relationships in the context of the environmental transformations that shaped the Baltic Sea Basin following the last glaciation.
-Its main interest is to explore how changing environmental conditions and human practices of marine mammal exploitation may have interacted over time, and how these interactions could  
-have contributed to patterns observed in the archaeological record.  
-In particular, this ABM project pretends to investigate how variability in ice conditions during the breeding season and hunting pressure exerted by humans influence the population 
-abundance and spatial distribution of harp seals through their effects on reproduction, survival, mobility and mortality, in the prehistoric Baltic Sea.
+## Model purpose
 
-## Conceptual Model  
-<img width="1918" height="1080" alt="{8671988D-5C84-44D1-9FE1-9C7B6DB38A34}" src="https://github.com/user-attachments/assets/3c628e86-1cdf-4799-a55e-aede0e85ba55" />  
+Specifically, this project aims to model past environmental conditions and human exploitation in order to investigate how harp seal  
+(*Pagophilus groenlandicus*) populations responded to different environmental conditions and human pressure.
 
-The conceptual model has been updated, aiming for a more direct cause-and-effect approach. This version of the model is intended to represent an initial level of  
-complexity regarding the subject of study (complexity level 1).
-Beyond the scope of level 1, there are various parameters and variables intended to complement future versions of the model.  
+## Current scope
 
-### Parameters and variables  
+The scope of this model has been defined to address interactions which, whilst simple, are relevant to future implementations.
+With this in mind, a deliberate decision was taken to consider only one species of mammal; to generalise the environmental conditions in aspects essential  
+to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst treating humans as a global parameter (hunting pressure).
+In sum, this model includes:
+- One Agent: the harp seal (*Pagophilus groenlandicus*)
+- Population dynamics
+- Ice conditions during the breeding season
+- Reproduction and survival of pups
+- Mortality due to hunting by humans
+- Natural mortality
+- Growth, decline and eventual extinction of the population
 
-For this version (<code>v0.3</code>), the following parameters and variables have been defined:  
+## Conceptual model
 
-#### Parameters:
-- Climate scenario;
-- Initial seal population
-- Initial human population
-#### Variables:
-- Temperature;
-- Ice quality;
-- Pup survival rate;
-- Human-seal encounters;
-- Hunting (as a decision);
-- Successful hunt.
+## Entities, parameters and variables
 
-#### Agents
-- <code>Seals</code>
-- <code>Humans</code>
+## Process flowchart
 
-### State Machine
-The present state-machine diagram has been developed to represent how an agent (<code>seals</code>) operates under different model inputs.  
+## State machine
 
-<img width="1918" height="1080" alt="{FDC0DD35-60D7-464F-BF1F-5CE633D51460}" src="https://github.com/user-attachments/assets/7a578edb-5822-4063-bd20-771d7fb066cb" />
+## Future development
 
-## Repository structure
-[Work in progress]
-\`\`\`
+## References
 
-model/       → NetLogo model files (.nlogo)
-data/        → Input datasets (CSV, shapefiles, etc.)
-results/     → Simulation outputs
-analysis/     → R scripts for analysis
-docs/        → Documentation and notes
-
-\`\`\`
-
-## Usage
-[Work in progress]
-### Requirements
-- [NetLogo](https://ccl.northwestern.edu/netlogo/)
-- [R](https://www.r-project.org/) (optional, for analysis)
-
-### How to run
-[Work in progress]
-## Results
-
-Simulation results include different patterns and comparisons with available archaeological data.
+## Development status
 
 ## License
 
 This template uses the MIT License.
 
-## Citation
-
+## Citation  
 If you use or adapt this model, please cite:
 > Bastias, F. (2026). *Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin*. Version 0.1.
 > DOI: https://doi.org/10.5281/zenodo.24008075
 
-## Acknowledgements
-
+## Acknowledgements  
 This repository was forked from: Angourakis, A. (2025). *CoDArchLab/Project2025_Template: Course repository template for Agent-based Modelling for Archaeologists.*  
 This work was developed as part of the MA course *Agent-based Modelling for Archaeologists: From Concept to Application and Publication*,
 taught by Andreas Angourakis at the University of Cologne.
 
----
+
