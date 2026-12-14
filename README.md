@@ -37,9 +37,9 @@ For now, I consider an abstract temporal and spatial representation.
 
 <img width="1337" height="862" alt="{FDB69A05-07FF-4029-B703-4E4FA0A5448A}" src="https://github.com/user-attachments/assets/1cc5be9e-a329-45e0-9896-873ad8f3f0f5" />
 
-## Entities, parameters and variables
-
 ## Process flowchart
+
+<img width="1747" height="995" alt="{86C69B18-B8BB-415A-98E9-DDF519638E18}" src="https://github.com/user-attachments/assets/1cc2b7d5-e97b-42e8-8619-6af0ae2f7b20" />
 
 ## State machine
 
