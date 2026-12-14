@@ -55,7 +55,7 @@ For now, I consider an abstract temporal and spatial representation.
 
 ## Citation  
 If you use or adapt this model, please cite:
-> Bastias, F. (2026). *Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin*. Version 0.1.
+> Bastias, F. (2026). *Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin*. Version 0.5.
 > DOI: https://doi.org/10.5281/zenodo.24008075
 
 ## Acknowledgements  
