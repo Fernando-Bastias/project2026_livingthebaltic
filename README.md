@@ -42,9 +42,9 @@ For now, I consider an abstract temporal and spatial representation.
 <img width="1747" height="995" alt="{86C69B18-B8BB-415A-98E9-DDF519638E18}" src="https://github.com/user-attachments/assets/1cc2b7d5-e97b-42e8-8619-6af0ae2f7b20" />
 
 ## State machine
+<img width="1004" height="871" alt="{D88DFBE5-90ED-44DB-9A1C-C2C098862685}" src="https://github.com/user-attachments/assets/92560a09-eb5e-4bb4-9fc3-f196b5029ab2" />
 
 ## Future development
-
 
 ## References
 
