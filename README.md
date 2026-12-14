@@ -52,7 +52,8 @@ For now, I consider an abstract temporal and spatial representation.
 
 ## License
 
-
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 ## Citation  
 If you use or adapt this model, please cite:
 > Bastias, F. (2026). *Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin*. Version 0.5.
