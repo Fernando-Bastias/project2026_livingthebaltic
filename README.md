@@ -1,16 +1,15 @@
-# Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin  
+# Living the Baltic: An agent-based model of human-animal-environment interaction under changing climatic scenarios in the Baltic Sea Basin  
 [![DOI](https://zenodo.org/badge/1448132380.svg)](https://doi.org/10.5281/zenodo.24008075)
 ## Overview
 
-This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected the populations  
-of harp seals in the prehistoric Baltic Sea.
-This project forms part of the activities associated with the MA course *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
+This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected harp seal populations in the prehistoric Baltic Sea.
+This project is being developed as part of the MA course *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
 it forms part of a broader doctoral research project, within the framework of the author’s doctoral studies at Stockholm University.
 
 ## Research problem
-Academic literature on the Baltic Sea region has highlighted the clear dependence of hunter-gatherer groups on the sea and its resources, as well as their relationship with it. Similarly, the practice of terrestrial hunting, together with the mechanisms and technology that made it possible, has also been the subject of considerable attention.  
-However, there is still scope to explore in greater depth how these practices were organised socially.  
-In this regard, further research is still needed to determine which patterns and relationships were necessary for the hunting of marine and terrestrial mammals. Furthermore, we must continue to pay attention to the social relationships implicit in hunting practices.
+Academic literature on the Baltic Sea region has highlighted the clear dependence of hunter-gatherer groups on the sea and its resources, as well as their relationship with the marine environment. Similarly, terrestrial hunting practices, together with the mechanisms and technology that made it possible, has also been the subject of considerable attention.  
+However, there is still scope to explore in greater depth how these practices were socially organised.
+In this regard, further research is needed to determine which patterns and relationships were necessary for the hunting of marine and terrestrial mammals. Furthermore, we must continue to pay attention to the social relationships implicit in hunting practices.
 
 ## Model purpose
   
@@ -19,19 +18,19 @@ and hunting pressures.
 
 ## Current scope
 
-The scope of this model has been defined to address interactions which, whilst simple, are relevant to future implementations.
-With this in mind, a deliberate decision was taken to consider only one species of mammal; to generalise the environmental conditions in aspects essential  
-to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst treating humans as a global parameter (hunting pressure).  
+The scope of this model has been defined to address interactions which, whilst simple, are relevant to future model developments.
+With this in mind, a deliberate decision was taken to consider only one species of mammal; to simplify environmental conditions by focusing on aspects essential  
+to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst representing human hunting pressure as a global parameter.
 Similarly, the current model does not correspond to the study area in either time or space; this will be taken into account in future implementations.  
-For now, I consider an abstract temporal and spatial representation.
+At this stage, the model uses an abstract temporal and spatial representation.
 ### In sum, this model includes:
 - One agent type: the harp seal (*Pagophilus groenlandicus*)
 - Population dynamics
 - Ice conditions during the breeding season
 - Reproduction and survival of pups
-- Mortality due to hunting by humans
+- Hunting-related mortality
 - Natural mortality
-- Population persistence, growth, decline and potential extirpation of the population
+- Population persistence, growth, decline and potential extirpation.
 
 ## Conceptual model
 
@@ -56,7 +55,7 @@ This project is licensed under the MIT License.
 See the [LICENSE](LICENSE) file for details.
 ## Citation  
 If you use or adapt this model, please cite:
-> Bastias, F. (2026). *Living the Baltic: An agent-based model of human-animal-environment interaction through changing climatic scenarios in the Baltic sea basin*. Version 0.5.
+> Bastias, F. (2026). *Living the Baltic: An agent-based model of human-animal-environment interaction under changing climatic scenarios in the Baltic sea basin*. Version 0.5.
 > DOI: https://doi.org/10.5281/zenodo.24008075
 
 ## Acknowledgements  
