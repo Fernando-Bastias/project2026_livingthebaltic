@@ -13,8 +13,7 @@ In this regard, further research is needed to determine which patterns and relat
 
 ## Model purpose
   
-The aim is to develop, understand, apply and evaluate a basic model of harp seal (*Pagophilus groenlandicus*) population dynamics under different reproductive conditions  
-and hunting pressures.
+The aim is to develop, understand, apply and evaluate a basic model of harp seal (*Pagophilus groenlandicus*) population dynamics under different reproductive conditions and hunting pressures.
 
 ## Current scope
 
