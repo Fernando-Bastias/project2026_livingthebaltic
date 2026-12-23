@@ -1,10 +1,12 @@
 # Living the Baltic: An agent-based model of human-animal-environment interaction under changing climatic scenarios in the Baltic Sea Basin  
-[![DOI](https://zenodo.org/badge/1448132380.svg)](https://doi.org/10.5281/zenodo.24008075)
+[![DOI](https://zenodo.org/badge/1448132380.svg)](https://doi.org/10.5281/zenodo.24008075) [![NetLogo](https://img.shields.io/badge/Platform-NetLogo-red)](https://ccl.northwestern.edu/netlogo/) ![Status](https://img.shields.io/badge/Status-In_development-yellow)
 ## Overview
 
-This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected harp seal populations in the prehistoric Baltic Sea.
+This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected harp seal populations in the prehistoric Baltic Sea.  
 This project is being developed as part of the MA course *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
 it forms part of a broader doctoral research project, within the framework of the author’s doctoral studies at Stockholm University.
+> [!NOTE]
+> As of the latest release, the project is being developed in ***NetLogo***.
 
 ## Research problem
 Academic literature on the Baltic Sea region has highlighted the clear dependence of hunter-gatherer groups on the sea and its resources, as well as their relationship with the marine environment. Similarly, terrestrial hunting practices, together with the mechanisms and technology that made it possible, has also been the subject of considerable attention.  
@@ -41,6 +43,8 @@ At this stage, the model uses an abstract temporal and spatial representation.
 
 ## State machine
 <img width="1004" height="871" alt="{D88DFBE5-90ED-44DB-9A1C-C2C098862685}" src="https://github.com/user-attachments/assets/92560a09-eb5e-4bb4-9fc3-f196b5029ab2" />
+
+## NetLogo
 
 ## Future development
 
