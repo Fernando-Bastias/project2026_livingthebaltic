@@ -43,7 +43,7 @@ At this stage, the model uses an abstract temporal and spatial representation.
 <img width="1004" height="871" alt="{D88DFBE5-90ED-44DB-9A1C-C2C098862685}" src="https://github.com/user-attachments/assets/92560a09-eb5e-4bb4-9fc3-f196b5029ab2" />
 
 ## NetLogo
-
+To view the full, up-to-date NetLogo code, please refer to the [model file](model/Model.nlogox).
 ## Future development
 
 ## References
