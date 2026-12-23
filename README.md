@@ -5,8 +5,6 @@
 This repository contains an ongoing project that uses agent-based modelling (ABM) to investigate how climatic conditions and human hunting pressure affected harp seal populations in the prehistoric Baltic Sea.  
 This project is being developed as part of the MA course *Agent-Based Modelling for Archaeologists*, taught at the University of Cologne (Germany). At the same time, 
 it forms part of a broader doctoral research project, within the framework of the author’s doctoral studies at Stockholm University.
-> [!NOTE]
-> As of the latest release, the project is being developed in ***NetLogo***.
 
 ## Research problem
 Academic literature on the Baltic Sea region has highlighted the clear dependence of hunter-gatherer groups on the sea and its resources, as well as their relationship with the marine environment. Similarly, terrestrial hunting practices, together with the mechanisms and technology that made it possible, has also been the subject of considerable attention.  
