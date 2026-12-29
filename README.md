@@ -16,7 +16,6 @@ In this regard, further research is needed to determine which patterns and relat
 The aim is to develop, understand, apply and evaluate a basic model of harp seal (*Pagophilus groenlandicus*) population dynamics under different reproductive conditions and hunting pressures.
 
 ## Current scope
-
 The scope of this model has been defined to address interactions which, whilst simple, are relevant to future model developments.
 With this in mind, a deliberate decision was taken to consider only one species of mammal; to simplify environmental conditions by focusing on aspects essential  
 to the species’ survival (the sea ice cover) and to consider only seals as agents, whilst representing human hunting pressure as a global parameter.
@@ -42,7 +41,19 @@ At this stage, the model uses an abstract temporal and spatial representation.
 ## State machine
 <img width="1004" height="871" alt="{D88DFBE5-90ED-44DB-9A1C-C2C098862685}" src="https://github.com/user-attachments/assets/92560a09-eb5e-4bb4-9fc3-f196b5029ab2" />
 
-## NetLogo
+## Implementation
+The model is being developed in NetLogo ```(v.7.0.4)```.  
+The ```breed``` has been defined as ```[seals seal]```.  
+The ```global``` parameters are: ```[ hunting-deaths, pup-deaths, natural-deaths, births ]```.  
+
+Six commands have been established:  
+- ```to setup```: Creates the initial population as established by the user in the interface via a slider;
+- ```to reproduction```: Calculates the ```births``` based on the ```reproduction-rate``` parameter;
+- ```to ice-related-mortality```: Considering only the ```seals``` whose condition is ```pup?=TRUE```, an ```ifelse``` is applied to determine if they survive. To do this, it generates a random number between 0 and 1 ```(random-float 1)```: if the ```ice-persistence``` parameter is greater than that number, the pup survives, and its condition ```pup?``` changes to ```FALSE```. Otherwise, it adds 1 to the death record ```(pup-deaths)``` and the agent disappears via ```die```.
+- ```to natural-mortality```: In line with the process flowchart, this command is executed after ```to ice-related-mortality```. Therefore, at this point there are no ```seals``` with the condition ```pup?=TRUE```, so this command applies to all agents equally. The command applies an ```if``` to determine if they survive. A random number between 0 and 1 ```(random-float 1)``` is generated: if the ```natural-mortality-rate``` parameter is less than that number, the agent survives. Otherwise, it adds one to the natural deaths record and the agent disappears via ```die```.
+- ```to hunting-mortality```: Finally, following the same logic as the previous commands, the agents face the ```hunting-pressure-rate``` parameter. Here, an ```if``` is used to determine if they survive. A random number between 0 and 1 ```(random-float 1)``` is generated: if the parameter is less than the random number, the agent survives. Otherwise, it is added to the hunting deaths record and the agent disappears via ```die```.
+- ```to go```: Command to start the simulation. It contains an ```if``` to automatically stop the simulation if ```count seals = 0```.
+
 To view the full, up-to-date NetLogo code, please refer to the [model file](model/Model.nlogox).
 ## Future development
 
