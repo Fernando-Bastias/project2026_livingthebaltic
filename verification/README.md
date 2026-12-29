@@ -17,7 +17,7 @@ These experiments are designed for model verification.
 | Test ID | Description | Status |
 |---|---|---|
 | V01-01 | Population control | :white_check_mark: |
-| V01-02 | Reproduction | Pending |
+| V01-02 | Reproduction | :white_check_mar: |
 | V01-03 | Ice-related pup mortality | Pending |
 | V01-04 | Natural mortality | Pending |
 | V01-05 | Hunting mortality | Pending |
@@ -58,7 +58,54 @@ All observed values matched the predefined mathematical expectations exactly. No
 ### Conclusion
 
 The baseline model succesfully passed the population control test. Under the specified experimental conditions, population abundance remained constant in the absence of demographic events.  
-This result provides evidence of correct model implementation under the tested conditions and does not constitute ecological or empirical validation.
+This result provides evidence of correct model implementation under the tested conditions and does not constitute ecological or empirical validation.  
+
+## V01-02 — Reproduction
+
+### Objective
+
+To verify that the reproduction mechanism generates the exact number of births predicted by its mathematical definition and that newborn individuals are correctly incorporated into the population.  
+
+### Experimental design
+Using Behavior Space:
+- Initial population: 100 individuals
+- Reproduction rate: 0.20
+- Ice persistence: 1
+- Natural mortality rate: 0
+- Hunting pressure rate: 0
+- Repetitions: 3
+- Time horizon: 5 ticks
+- Random seeds: 1001, 1002, 1003
+
+### Expected results
+
+Population growth is determined by the reproduction rate and the rounding of the number of births at each tick. In the absence of mortality, population abundance must increase by exactly the number of newborn individuals.  
+
+| Tick | Expected births | Expected population |
+|---|---|---|
+| 0 | 0 | 100 |
+| 1 | 20 | 120 |
+| 2 | 24 | 144 |
+| 3 | 29 | 173 |
+| 4 | 35 | 208 |
+| 5 | 42 | 250 |  
+
+### Acceptance criteria
+
+All three repetitions must match the predefined population abundance and birth counts exactly at every tick. All mortality counters must remain equal to zero throughout the experiment.  
+
+### Observed results
+
+Verification conducted on 2026/12/29 using ```NetLogo 7.0.4``` and the ```verification-baseline-v1.nlogox``` model.  
+All three repetitions completed the five-tick experimental horizon, producing a total of 18 observations, including the initial conditions.  
+The observed population abundance and number of births matched the mathematical expectations exactly in all repetitions. Each simulation produced 150 cumulative births and reached a final population of 250 individuals. All mortality counters remained equal to zero.
+No missing observations, duplicated run-tick combinations, or discrepancies were identified.  
+
+### Conclusion
+
+The baseline model successfully passed the deterministic reproduction test under the specified experimental conditions.  
+The results provide evidence that the reproduction mechanism and the incorporation of surviving newborn individuals into subsequent reproductive cycles are consistent with the implemented mathematical rules.  
+This verification does not establish the biological or ecological validity of the reproduction mechanism.
 
 ## Methodological reference
 
