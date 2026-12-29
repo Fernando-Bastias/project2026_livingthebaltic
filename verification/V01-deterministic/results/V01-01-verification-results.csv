@@ -1,0 +1,14 @@
+"Check","Passed"
+"Correct_repetitions",TRUE
+"Correct_observations",TRUE
+"Complete_runs",TRUE
+"Initial_population",TRUE
+"Reproduction_rate",TRUE
+"Ice_persistence",TRUE
+"Natural_mortality_rate",TRUE
+"Hunting_pressure_rate",TRUE
+"Population_control",TRUE
+"Births_control",TRUE
+"Pup_deaths_control",TRUE
+"Natural_deaths_control",TRUE
+"Hunting_deaths_control",TRUE
