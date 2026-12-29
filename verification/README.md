@@ -19,9 +19,9 @@ These experiments are designed for model verification.
 | [V01-01](#v01-01-population-control) | Population control | ✅ |
 | [V01-02](#v01-02-reproduction) | Reproduction | ✅ |
 | [V01-03](#v01-03-ice-related-pup-mortality) | Ice-related pup mortality | ✅ |
-| V01-04 | Natural mortality | ✅ |
-| V01-05 | Hunting mortality | ✅|
-| V01-06 | Empty population | ✅ |
+| [V01-04](#v01-04-natural-mortality) | Natural mortality | ✅ |
+| [V01-05](v01-05-hunting-mortality) | Hunting mortality | ✅|
+| [V01-06](#v01-06-internal-stop-condition) | Stop condition | ✅ |
 
 ## V01-01: Population control
 
