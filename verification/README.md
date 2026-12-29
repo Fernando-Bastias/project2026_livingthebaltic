@@ -16,9 +16,9 @@ These experiments are designed for model verification.
 
 | Test ID | Description | Status |
 |---|---|---|
-| V01-01 | Population control | ✅: |
-| V01-02 | Reproduction | ✅: |
-| V01-03 | Ice-related pup mortality | Pending |
+| V01-01 | Population control | ✅ |
+| V01-02 | Reproduction | ✅ |
+| V01-03 | Ice-related pup mortality | ✅ |
 | V01-04 | Natural mortality | Pending |
 | V01-05 | Hunting mortality | Pending |
 | V01-06 | Empty population | Pending |
@@ -105,7 +105,56 @@ No missing observations, duplicated run-tick combinations, or discrepancies were
 
 The baseline model successfully passed the deterministic reproduction test under the specified experimental conditions.  
 The results provide evidence that the reproduction mechanism and the incorporation of surviving newborn individuals into subsequent reproductive cycles are consistent with the implemented mathematical rules.  
-This verification does not establish the biological or ecological validity of the reproduction mechanism.
+This verification does not establish the biological or ecological validity of the reproduction mechanism.  
+
+## V01-03 — Ice related pup mortality
+
+### Objective
+
+To verify that the ice-related pup mortality mechanism behaves according to its mathematical definition under extreme parameter conditions.  
+The survival of all newborn individuals when ice persistence equals 1 was previously verified in V01-02. Therefore, this experiment focuses on the opposite extreme, where ice persistence equals 0.
+
+### Experimental design
+Using Behavior Space:
+- Initial population: 100 individuals
+- Reproduction rate: 0.20
+- Ice persistence: 0
+- Natural mortality rate: 0
+- Hunting pressure rate: 0
+- Repetitions: 3
+- Time horizon: 5 ticks
+- Random seeds: 1001, 1002, 1003
+
+### Expected results
+
+When ice persistence equals 0, all newborn individuals must die during the ice-related mortality procedure. Consequently, births and pup deaths must be equal at every tick, resulting in no net population change.  
+
+| Tick | Expected births | Expected pup deaths | Expected population |
+|---|---|---|---|
+| 0 | 0 | 0 | 100 |
+| 1 | 20 | 20 | 100 |
+| 2 | 20 | 20 | 100 |
+| 3 | 20 | 20 | 100 |
+| 4 | 20 | 20 | 100 |
+| 5 | 20 | 20 | 100 |  
+
+### Acceptance criteria
+
+All three repetitions must match the predefined mathematical expectations exactly. Population abundance must remain constant at 100 individuals, while births and pup deaths must equal 20 per tick after initialization.  
+Natural mortality and hunting mortality counters must remain equal to zero throughout the experiment.  
+
+### Observed results
+
+Verification conducted on 2026/12/29 using ```NetLogo 7.0.4``` and the ```verification-baseline-v1.nlogox``` model.  
+All three repetitions completed the five-tick experimental horizon, producing 18 observations, including the initial conditions.  
+Each repetition produced 100 cumulative births and 100 cumulative pup deaths, resulting in a constant population of 100 individuals.  
+All recorded demographic values matched the predefined mathematical expectations exactly. No missing observations, duplicated run-tick combinations, or discrepancies were identified.
+
+### Conclusion
+
+The baseline model successfully passed the deterministic ice-related pup mortality test.  
+Together with the results of V01-02, this experiment provides evidence that the ice-related pup mortality mechanism behaves correctly at both extremes of the ice-persistence parameter.  
+Intermediate parameter values will be examined during stochastic verification (V02).  
 
 ## Methodological reference
 
