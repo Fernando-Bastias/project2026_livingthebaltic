@@ -54,7 +54,7 @@ Six commands have been established:
 - ```to hunting-mortality```: Finally, following the same logic as the previous commands, the agents face the ```hunting-pressure-rate``` parameter. Here, an ```if``` is used to determine if they survive. A random number between 0 and 1 ```(random-float 1)``` is generated: if the parameter is less than the random number, the agent survives. Otherwise, it is added to the hunting deaths record and the agent disappears via ```die```.
 - ```to go```: Command to start the simulation. It contains an ```if``` to automatically stop the simulation if ```count seals = 0```.
 
-To view the full, up-to-date NetLogo code, please refer to the [model file](model/baseline_model.nlogox).  
+To view the full, up-to-date NetLogo code, please refer to the [model file](model/verification-baseline-v1.nlogox).  
 
 ## Verification
 
