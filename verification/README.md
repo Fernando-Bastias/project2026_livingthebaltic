@@ -16,8 +16,8 @@ These experiments are designed for model verification.
 
 | Test ID | Description | Status |
 |---|---|---|
-| V01-01 | Population control | :white_check_mark: |
-| V01-02 | Reproduction | :white_check_mar: |
+| V01-01 | Population control | ✅: |
+| V01-02 | Reproduction | ✅: |
 | V01-03 | Ice-related pup mortality | Pending |
 | V01-04 | Natural mortality | Pending |
 | V01-05 | Hunting mortality | Pending |
