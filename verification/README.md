@@ -16,7 +16,7 @@ These experiments are designed for model verification.
 
 | Test ID | Description | Status |
 |---|---|---|
-| V01-01 | Population control | Pending |
+| V01-01 | Population control | :white_check_mark: |
 | V01-02 | Reproduction | Pending |
 | V01-03 | Ice-related pup mortality | Pending |
 | V01-04 | Natural mortality | Pending |
@@ -51,11 +51,14 @@ All recorded observations across the three repetitions must match the expected r
 
 ### Observed results
 
-Pending.
+Verification conducted on 2026/12/29 using ´´´ NetLogo 7.0.4 ´´´. All three repetitions completed the five-tick experimental horizon, producing a total of 18 observations, including the initial conditions.  
+Population abundance remained constant at 100 individuals throughout all repetitios. Births, pup deaths, natural deaths, and hunting deaths remained equal to zero.  
+All observed values matched the predefined mathematical expectations exactly. No missing observations, duplicated run-tick combinations, or discrepancies were identified.
 
 ### Conclusion
 
-Pending.
+The baseline model succesfully passed the population control test. Under the specified experimental conditions, population abundance remained constant in the absence of demographic events.  
+This result provides evidence of correct model implementation under the tested conditions and does not constitute ecological or empirical validation.
 
 ## Methodological reference
 
