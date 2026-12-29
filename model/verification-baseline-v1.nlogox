@@ -1191,5 +1191,67 @@ setup</setup>
         </enumeratedValueSet>
       </constants>
     </experiment>
+    <experiment name="V01-04-natural-mortality" repetitions="3" sequentialRunOrder="true" runMetricsEveryStep="true" timeLimit="5">
+      <setup>random-seed (1000 + behaviorspace-run-number)
+setup</setup>
+      <go>go</go>
+      <exitCondition>count seals = 0</exitCondition>
+      <metrics>
+        <metric>ticks</metric>
+        <metric>count seals</metric>
+        <metric>births</metric>
+        <metric>pup-deaths</metric>
+        <metric>natural-deaths</metric>
+        <metric>hunting-deaths</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="initial-seal-population">
+          <value value="100"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="natural-mortality-rate">
+          <value value="1"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="ice-persistence">
+          <value value="1"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="reproduction-rate">
+          <value value="0"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="hunting-pressure-rate">
+          <value value="0"></value>
+        </enumeratedValueSet>
+      </constants>
+    </experiment>
+    <experiment name="V01-05-hunting-mortality" repetitions="3" sequentialRunOrder="true" runMetricsEveryStep="true" timeLimit="5">
+      <setup>random-seed (1000 + behaviorspace-run-number)
+setup</setup>
+      <go>go</go>
+      <exitCondition>count seals = 0</exitCondition>
+      <metrics>
+        <metric>ticks</metric>
+        <metric>count seals</metric>
+        <metric>births</metric>
+        <metric>pup-deaths</metric>
+        <metric>natural-deaths</metric>
+        <metric>hunting-deaths</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="initial-seal-population">
+          <value value="100"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="natural-mortality-rate">
+          <value value="0"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="ice-persistence">
+          <value value="1"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="reproduction-rate">
+          <value value="0"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="hunting-pressure-rate">
+          <value value="1"></value>
+        </enumeratedValueSet>
+      </constants>
+    </experiment>
   </experiments>
 </model>

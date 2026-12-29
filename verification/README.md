@@ -20,7 +20,7 @@ These experiments are designed for model verification.
 | V01-02 | Reproduction | ✅ |
 | V01-03 | Ice-related pup mortality | ✅ |
 | V01-04 | Natural mortality | ✅ |
-| V01-05 | Hunting mortality | Pending |
+| V01-05 | Hunting mortality | ✅|
 | V01-06 | Empty population | Pending |
 | V01-07 | Reproduction rounding | Pending |
 
@@ -202,7 +202,52 @@ Together with the results of the previous verification experiments, these findin
 The experiment also confirms that simulations terminate upon population extirpation under the specified BehaviorSpace configuration. However, it does not independently verify the internal stopping condition implemented in the go procedure.  
 Intermediate natural mortality rates will be examined during stochastic verification (V02).  
 
+## V01-05 — Hunting mortality
 
+### Objective
+
+To verify that the hunting mortality mechanism behaves according to its mathematical definition under extreme parameter conditions.  
+The absence of hunting mortality when hunting pressure equals 0 was previously verified in V01-01 through V01-04. Therefore, this experiment focuses on the opposite extreme, where hunting pressure equals 1.  
+
+### Experimental design
+Using Behavior Space:
+- Initial population: 100 individuals
+- Reproduction rate: 0
+- Ice persistence: 1
+- Natural mortality rate: 0
+- Hunting pressure rate: 1
+- Repetitions: 3
+- Time horizon: 5 ticks
+- Random seeds: 1001, 1002, 1003
+
+### Expected results
+
+When hunting pressure equals 1, all individuals exposed to hunting mortality must die. In the absence of reproduction and other sources of mortality, population extirpation is expected to occur during the first tick.  
+
+| Tick | Expected population | Expected hunting deaths |
+|---|---|---|
+| 0 | 100 | 0 |
+| 1 | 0 | 100 | 
+
+### Acceptance criteria  
+
+All three repetitions must match the predefined mathematical expectations exactly.  
+Population extirpation must occur at tick 1, with exactly 100 hunting deaths per repetition. All other demographic counters must remain equal to zero.  
+Each repetition must produce exactly two observations, including the initial conditions, with no additional observations after extirpation.  
+
+### Observed results
+
+Verification conducted on 2026/12/29 using ```NetLogo 7.0.4``` and the ```verification-baseline-v1.nlogox``` model.  
+All three repetitions reached population extirpation at tick 1, producing six observations in total.  
+Exactly 100 hunting deaths were recorded per repetition, while all other demographic counters remained equal to zero.  
+All observed values matched the predefined mathematical expectations. No missing observations, duplicated run-tick combinations, or discrepancies were identified.
+
+### Conclusion
+
+The baseline model successfully passed the deterministic hunting mortality test.  
+Together with the results of previous verification experiments, these findings provide evidence that the hunting mortality mechanism behaves correctly at both extremes of its parameter.  
+Intermediate hunting pressure rates will be examined during stochastic verification (V02).  
+These results provide evidence of correct model implementation under the tested conditions and do not establish the archaeological or ecological validity of the hunting mortality mechanism.  
 
 ## Methodological reference
 
