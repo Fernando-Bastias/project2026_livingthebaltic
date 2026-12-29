@@ -16,14 +16,14 @@ These experiments are designed for model verification.
 
 | Test ID | Description | Status |
 |---|---|---|
-| V01-01 | Population control | ✅ |
-| V01-02 | Reproduction | ✅ |
-| V01-03 | Ice-related pup mortality | ✅ |
+| [V01-01](#v01-01-population-control) | Population control | ✅ |
+| [V01-02](#v01-02-reproduction) | Reproduction | ✅ |
+| [V01-03](#v01-03-ice-related-pup-mortality) | Ice-related pup mortality | ✅ |
 | V01-04 | Natural mortality | ✅ |
 | V01-05 | Hunting mortality | ✅|
 | V01-06 | Empty population | ✅ |
 
-## V01-01 — Population control
+## V01-01: Population control
 
 ### Objective
 
@@ -59,7 +59,7 @@ All observed values matched the predefined mathematical expectations exactly. No
 The baseline model succesfully passed the population control test. Under the specified experimental conditions, population abundance remained constant in the absence of demographic events.  
 This result provides evidence of correct model implementation under the tested conditions and does not constitute ecological or empirical validation.  
 
-## V01-02 — Reproduction
+## V01-02: Reproduction
 
 ### Objective
 
@@ -106,7 +106,7 @@ The baseline model successfully passed the deterministic reproduction test under
 The results provide evidence that the reproduction mechanism and the incorporation of surviving newborn individuals into subsequent reproductive cycles are consistent with the implemented mathematical rules.  
 This verification does not establish the biological or ecological validity of the reproduction mechanism.  
 
-## V01-03 — Ice related pup mortality
+## V01-03: Ice related pup mortality
 
 ### Objective
 
@@ -155,7 +155,7 @@ The baseline model successfully passed the deterministic ice-related pup mortali
 Together with the results of V01-02, this experiment provides evidence that the ice-related pup mortality mechanism behaves correctly at both extremes of the ice-persistence parameter.  
 Intermediate parameter values will be examined during stochastic verification (V02).  
 
-## V01-04 — Natural mortality
+## V01-04: Natural mortality
 
 ### Objective
 
@@ -201,7 +201,7 @@ Together with the results of the previous verification experiments, these findin
 The experiment also confirms that simulations terminate upon population extirpation under the specified BehaviorSpace configuration. However, it does not independently verify the internal stopping condition implemented in the go procedure.  
 Intermediate natural mortality rates will be examined during stochastic verification (V02).  
 
-## V01-05 — Hunting mortality
+## V01-05: Hunting mortality
 
 ### Objective
 
@@ -248,7 +248,7 @@ Together with the results of previous verification experiments, these findings p
 Intermediate hunting pressure rates will be examined during stochastic verification (V02).  
 These results provide evidence of correct model implementation under the tested conditions and do not establish the archaeological or ecological validity of the hunting mortality mechanism.    
 
-## V01-06 — Internal stop condition
+## V01-06: Internal stop condition
 
 ### Objective
 
