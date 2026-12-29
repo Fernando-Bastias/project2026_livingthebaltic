@@ -21,8 +21,7 @@ These experiments are designed for model verification.
 | V01-03 | Ice-related pup mortality | ✅ |
 | V01-04 | Natural mortality | ✅ |
 | V01-05 | Hunting mortality | ✅|
-| V01-06 | Empty population | Pending |
-| V01-07 | Reproduction rounding | Pending |
+| V01-06 | Empty population | ✅ |
 
 ## V01-01 — Population control
 
