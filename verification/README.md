@@ -8,7 +8,6 @@ These experiments are designed for model verification.
 
 ## Model version
 
-- **Model:** Living the Baltic
 - **Baseline:** `model/verification-baseline-v1.nlogox`
 - **NetLogo version:** 7.0.4
 
@@ -306,4 +305,6 @@ The experiment also provides evidence that newborn individuals are exposed to hu
 
 ## Methodological reference
 
-Grimm, V., et al. (2014). Towards better modelling and decision support: Documenting model development, testing, and analysis using TRACE. *Ecological Modelling, 280*, 129–139. https://doi.org/10.1016/j.ecolmodel.2014.01.018
+The structure of this document and the contents of the entire [verification folder](/verification) draw on the methodological guidelines provided by the TRACE and ODD protocols, without strictly adhering to their original structures.  
+- _Grimm, V., et al. (2014). Towards better modelling and decision support: Documenting model development, testing, and analysis using TRACE. *Ecological Modelling, 280*, 129–139. https://doi.org/10.1016/j.ecolmodel.2014.01.018_
+- _Grimm, V., et al. (2020). The ODD protocol for describing agent-based and other simulation models: A second update to improve clarity, replication, and structural realism. *Journal of Artificial Societies and Social Simulation, 23*(2), 7. https://doi.org/10.18564/jasss.4259_
