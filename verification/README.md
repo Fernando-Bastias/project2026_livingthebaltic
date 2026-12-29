@@ -51,7 +51,7 @@ All recorded observations across the three repetitions must match the expected r
 
 ### Observed results
 
-Verification conducted on 2026/12/29 using ´´´ NetLogo 7.0.4 ´´´. All three repetitions completed the five-tick experimental horizon, producing a total of 18 observations, including the initial conditions.  
+Verification conducted on 2026/12/29 using ```NetLogo 7.0.4```. All three repetitions completed the five-tick experimental horizon, producing a total of 18 observations, including the initial conditions.  
 Population abundance remained constant at 100 individuals throughout all repetitios. Births, pup deaths, natural deaths, and hunting deaths remained equal to zero.  
 All observed values matched the predefined mathematical expectations exactly. No missing observations, duplicated run-tick combinations, or discrepancies were identified.
 
