@@ -156,6 +156,54 @@ The baseline model successfully passed the deterministic ice-related pup mortali
 Together with the results of V01-02, this experiment provides evidence that the ice-related pup mortality mechanism behaves correctly at both extremes of the ice-persistence parameter.  
 Intermediate parameter values will be examined during stochastic verification (V02).  
 
+## V01-04 — Natural mortality
+
+### Objective
+
+To verify that the natural-mortality mechanism behaves according to its mathematical definition under extreme parameter conditions.  
+The absence of natural mortality when the natural mortality rate equals 0 was previously verified in V01-01, V01-02, and V01-03. Therefore, this experiment focuses on the opposite extreme, where the natural mortality rate equals 1.  
+
+### Experimental design
+Using Behavior Space:
+- Initial population: 100 individuals
+- Reproduction rate: 0
+- Ice persistence: 1
+- Natural mortality rate: 1
+- Hunting pressure rate: 0
+- Repetitions: 3
+- Time horizon: 5 ticks
+- Random seeds: 1001, 1002, 1003
+
+### Expected results
+
+When the natural mortality rate equals 1, all individuals exposed to natural mortality must die. In the absence of reproduction and other sources of mortality, population extirpation is expected to occur during the first tick.  
+
+| Tick | Expected population | Expected natural deaths |
+|---|---|---|
+| 0 | 100 | 0 |
+| 1 | 0 | 100 | 
+
+### Acceptance criteria  
+
+All three repetitions must match the predefined mathematical expectations exactly.  
+Population extirpation must occur at tick 1, with exactly 100 natural deaths per repetition. All other demographic counters must remain equal to zero.  
+Each repetition must produce exactly two observations, including the initial conditions, with no additional observations after extirpation.
+
+### Observed results
+
+Verification conducted on 2026/12/29 using ```NetLogo 7.0.4``` and the ```verification-baseline-v1.nlogox``` model.  
+All three repetitions reached population extirpation at tick 1, producing six observations in total.  
+Exactly 100 natural deaths were recorded per repetition, while all other demographic counters remained equal to zero.  
+All observed values matched the predefined mathematical expectations. No missing observations, duplicated run-tick combinations, or discrepancies were identified.
+
+### Conclusion
+
+Together with the results of the previous verification experiments, these findings provide evidence that the natural mortality mechanism behaves correctly at both extremes of its parameter.  
+The experiment also confirms that simulations terminate upon population extirpation under the specified BehaviorSpace configuration. However, it does not independently verify the internal stopping condition implemented in the go procedure.  
+Intermediate natural mortality rates will be examined during stochastic verification (V02).  
+
+
+
 ## Methodological reference
 
 Grimm, V., et al. (2014). Towards better modelling and decision support: Documenting model development, testing, and analysis using TRACE. *Ecological Modelling, 280*, 129–139. https://doi.org/10.1016/j.ecolmodel.2014.01.018
