@@ -247,7 +247,63 @@ All observed values matched the predefined mathematical expectations. No missing
 The baseline model successfully passed the deterministic hunting mortality test.  
 Together with the results of previous verification experiments, these findings provide evidence that the hunting mortality mechanism behaves correctly at both extremes of its parameter.  
 Intermediate hunting pressure rates will be examined during stochastic verification (V02).  
-These results provide evidence of correct model implementation under the tested conditions and do not establish the archaeological or ecological validity of the hunting mortality mechanism.  
+These results provide evidence of correct model implementation under the tested conditions and do not establish the archaeological or ecological validity of the hunting mortality mechanism.    
+
+## V01-06 — Internal stop condition
+
+### Objective
+
+To verify that the internal stopping condition implemented in the go procedure correctly terminates the simulation when population abundance equals zero.  
+Two complementary scenarios were designed to distinguish between an initially empty population and population extirpation occurring during simulation.  
+
+### Experimental design
+Using Behavior Space:
+| Parameter | Scenario A | Scenario B |
+|---|---|---|
+| Initial population | 0 | 100 |
+| Reproduction rate | 0.2 | 0.2 |
+| Ice persistence | 1 | 1 |
+| Natural mortality rate | 0 | 0 |
+| Hunting pressure rate | 1 | 1 |
+| Repetitions | 3 | 3 |
+| Max. time | 5 ticks | 5 ticks |
+
+- Total runs: 6
+- Intended random seeds: 1001-1006
+- BehaviorSpace external stop condition: disabled  
+
+### Expected results
+
+In Scenario A, the simulation must terminate immediately after initialization without advancing any ticks.  
+In Scenario B, the initial population of 100 individuals must produce 20 newborn individuals during the first tick. All 120 individuals must subsequently die during the hunting mortality procedure. The simulation must terminate before advancing to tick 2.  
+
+| Scenario | Tick | Population | Births | Hunting deaths
+|---|---|---|---|---| 
+| A | 0 | 0 | 0 |0|
+| B | 0 | 100 | 0 | 0 |
+| B | 1 | 0 | 20 |120|
+
+### Acceptance criteria  
+
+All repetitions must match the predefined mathematical expectations exactly.  
+Scenario A must produce one observation per repetition, with no advancement beyond tick 0.  
+Scenario B must produce two observations per repetition, with population extirpation occurring at tick 1 and no subsequent tick advancement.  
+A total of nine observations is expected across the six repetitions.  
+Both scenarios must terminate before reaching the maximum experimental time horizon.
+
+### Observed results
+
+Verification conducted on 2026/12/29 using ```NetLogo 7.0.4``` and the ```verification-baseline-v1.nlogox``` model.  
+All six repetitions matched the predefined expectations, producing nine observations in total.  
+In Scenario A, all three simulations terminated at tick 0 without demographic events.  
+In Scenario B, all three simulations produced 20 births and 120 hunting deaths during the first tick, resulting in population extirpation. No subsequent ticks were recorded.  
+No missing observations, duplicated run-tick combinations, or demographic discrepancies were identified.  
+
+### Conclusion
+
+The observed results are consistent with the expected behaviour of the internal stopping condition under both tested scenarios.  
+Attribution of early termination to the internal stopping mechanism depends on confirmation of the experimental configuration, particularly the absence of an external BehaviorSpace stopping condition.  
+The experiment also provides evidence that newborn individuals are exposed to hunting mortality within the same tick in which they are created.  
 
 ## Methodological reference
 
